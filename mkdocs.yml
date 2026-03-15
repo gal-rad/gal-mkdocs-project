@@ -1,2 +1,14 @@
 site_name: Мой проект MkDocs
 site_description: Документация для обучающего проекта MKDocs
+theme : 
+  name : material
+  logo : images/logo.svg
+  font: 
+    text: Roboto
+    code: Arial
+language : ru
+palette : 
+ - scheme : default
+primary : deep purple
+accent : white
+
