@@ -1,1 +1,18 @@
-site_name: My Docs
+site_name: Мой проект MkDocs
+site_description: Документация для обучающего проекта MKDocs           
+theme:
+ name: material
+ logo: images/logo.svg
+ font:
+   text: Arial
+   code: Helvetica
+language: ru
+pallette: 
+ - scheme: default
+ primary: indigo
+ accent: white   
+
+ nav:
+  - Главная страница: index.md 
+  - Инструкция: instruction.md 
+  
